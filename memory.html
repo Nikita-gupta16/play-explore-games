@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Memory Match | Game Arcade</title>
+
+    <link rel="stylesheet" href="memory.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <!-- HEADER -->
+
+        <header class="header">
+
+            <a href="../index.html" class="home-btn">🏠 Home</a>
+
+            <h1>🧠 MEMORY MATCH</h1>
+
+            <button id="restartBtn" class="restart-btn">
+                🔄 Restart
+            </button>
+
+        </header>
+
+        <!-- GAME INFORMATION -->
+
+        <div class="stats">
+
+            <div class="stat-card">
+                <span>⭐ Score</span>
+                <h2 id="score">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>🎯 Moves</span>
+                <h2 id="moves">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>⏱ Time</span>
+                <h2 id="timer">90</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>🏆 Best</span>
+                <h2 id="bestScore">0</h2>
+            </div>
+
+        </div>
+
+        <!-- LEVEL INFORMATION -->
+
+        <div class="level-info">
+
+            <h2>Level <span id="level">1</span></h2>
+
+            <p>Find all matching pairs!</p>
+
+        </div>
+
+        <!-- PROGRESS -->
+
+        <div class="progress-container">
+
+            <div class="progress-bar" id="progressBar"></div>
+
+        </div>
+
+        <!-- GAME BOARD -->
+
+        <div class="game-board" id="gameBoard"></div>
+
+        <p class="instructions">
+            Flip two cards and find matching emojis.
+            Match all pairs before the timer reaches zero!
+        </p>
+
+    </div>
+
+    <!-- GAME OVER / WIN OVERLAY -->
+
+    <div class="overlay" id="overlay">
+
+        <div class="dialog">
+
+            <h2 id="overlayTitle">🧠 Memory Match</h2>
+
+            <p id="overlayMessage">
+                Find all matching cards!
+            </p>
+
+            <button id="startBtn">▶ Play Now</button>
+
+            <button id="nextLevelBtn" hidden>
+                ➡ Next Level
+            </button>
+
+            <button id="overlayRestartBtn">
+                🔄 Restart
+            </button>
+
+            <a href="../index.html" class="overlay-home">
+                🏠 Home
+            </a>
+
+        </div>
+
+    </div>
+
+    <script src="memory.js"></script>
+
+</body>
+
+</html>

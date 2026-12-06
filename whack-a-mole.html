@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Whack A Mole | Game Arcade</title>
+
+    <link rel="stylesheet" href="whack-a-mole.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <!-- HEADER -->
+
+        <header class="header">
+
+            <a href="../index.html" class="home-btn">🏠 Home</a>
+
+            <h1>🐹 WHACK-A-MOLE</h1>
+
+            <button id="restartBtn" class="restart-btn">
+                🔄 Restart
+            </button>
+
+        </header>
+
+
+        <!-- DESCRIPTION -->
+
+        <div class="description">
+            <h2>Catch the Mole!</h2>
+            <p>Click the moles before they disappear!</p>
+        </div>
+
+
+        <!-- STATS -->
+
+        <div class="stats">
+
+            <div class="stat-card">
+                <h3>⭐ Score</h3>
+                <h2 id="score">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>⏱️ Time</h3>
+                <h2 id="timer">30</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>🏆 Best</h3>
+                <h2 id="bestScore">0</h2>
+            </div>
+
+        </div>
+
+
+        <!-- LEVEL -->
+
+        <div class="level-info">
+            <h2 id="level">🎯 Level 1</h2>
+            <p id="levelMessage">Get ready to play!</p>
+        </div>
+
+
+        <!-- MOLE BOARD -->
+
+        <div class="game-board" id="gameBoard">
+
+            <button class="hole" data-index="0"></button>
+            <button class="hole" data-index="1"></button>
+            <button class="hole" data-index="2"></button>
+
+            <button class="hole" data-index="3"></button>
+            <button class="hole" data-index="4"></button>
+            <button class="hole" data-index="5"></button>
+
+            <button class="hole" data-index="6"></button>
+            <button class="hole" data-index="7"></button>
+            <button class="hole" data-index="8"></button>
+
+        </div>
+
+
+        <!-- MESSAGE -->
+
+        <div class="game-status">
+            <h2 id="result">Press Play Now to start!</h2>
+        </div>
+
+
+        <!-- BUTTONS -->
+
+        <div class="buttons">
+
+            <button id="nextLevelBtn" hidden>
+                ➡️ Next Level
+            </button>
+
+            <button id="playBtn">
+                ▶ Play Now
+            </button>
+
+        </div>
+
+
+        <!-- INSTRUCTIONS -->
+
+        <div class="instructions">
+
+            <h3>🎮 How to Play</h3>
+
+            <p>1. Click Play Now to start.</p>
+            <p>2. Watch for moles appearing in the holes.</p>
+            <p>3. Click a mole to earn 10 points.</p>
+            <p>4. Reach the target score before time runs out.</p>
+            <p>5. Complete all levels to become the champion!</p>
+
+        </div>
+
+    </div>
+
+
+    <!-- OVERLAY -->
+
+    <div class="overlay" id="overlay">
+
+        <div class="dialog">
+
+            <h1 id="overlayTitle">🐹 WHACK-A-MOLE</h1>
+
+            <p id="overlayMessage">
+                Catch as many moles as possible in 30 seconds!
+            </p>
+
+            <button id="overlayStartBtn">
+                ▶ Play Now
+            </button>
+
+            <button id="overlayNextBtn" hidden>
+                🏆 Next Level
+            </button>
+
+            <button id="overlayRestartBtn" hidden>
+                🔄 Restart
+            </button>
+
+            <a href="../index.html" class="home-link">
+                🏠 Home
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <script src="whack-a-mole.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tic Tac Toe | Game Arcade</title>
+
+    <link rel="stylesheet" href="tic-tac-toe.css">
+
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <!-- HEADER -->
+
+        <header class="header">
+
+            <a href="../index.html" class="home-btn">
+                🏠 Home
+            </a>
+
+            <h1>❌ TIC TAC TOE ⭕</h1>
+
+            <button id="restartBtn" class="restart-btn">
+                🔄 Restart
+            </button>
+
+        </header>
+
+
+        <!-- GAME MODE -->
+
+        <div class="game-mode">
+
+            <h2>🎮 Two Player Mode</h2>
+
+            <p>Challenge your friend!</p>
+
+        </div>
+
+
+        <!-- SCORE BOARD -->
+
+        <div class="score-board">
+
+            <div class="player-card player-x">
+
+                <h3>❌ Player X</h3>
+
+                <h2 id="scoreX">0</h2>
+
+            </div>
+
+
+            <div class="player-card player-o">
+
+                <h3>⭕ Player O</h3>
+
+                <h2 id="scoreO">0</h2>
+
+            </div>
+
+
+            <div class="player-card">
+
+                <h3>🤝 Draws</h3>
+
+                <h2 id="drawScore">0</h2>
+
+            </div>
+
+        </div>
+
+
+        <!-- TURN INFORMATION -->
+
+        <div class="turn-info">
+
+            <h2 id="turnText">Player X's Turn</h2>
+
+            <p>Get three symbols in a row to win!</p>
+
+        </div>
+
+
+        <!-- GAME BOARD -->
+
+        <div class="game-board" id="gameBoard">
+
+            <button class="cell" data-index="0"></button>
+
+            <button class="cell" data-index="1"></button>
+
+            <button class="cell" data-index="2"></button>
+
+            <button class="cell" data-index="3"></button>
+
+            <button class="cell" data-index="4"></button>
+
+            <button class="cell" data-index="5"></button>
+
+            <button class="cell" data-index="6"></button>
+
+            <button class="cell" data-index="7"></button>
+
+            <button class="cell" data-index="8"></button>
+
+        </div>
+
+
+        <!-- GAME STATUS -->
+
+        <div class="game-status">
+
+            <h2 id="resultText">
+                Let's Play!
+            </h2>
+
+        </div>
+
+
+        <!-- BUTTONS -->
+
+        <div class="buttons">
+
+            <button id="nextRoundBtn" hidden>
+                ➡ Next Round
+            </button>
+
+            <button id="resetScoreBtn">
+                🏆 Reset Score
+            </button>
+
+        </div>
+
+
+        <p class="instructions">
+
+            Player X and Player O take turns.
+
+            Match three symbols horizontally, vertically
+            or diagonally to win!
+
+        </p>
+
+    </div>
+
+
+    <!-- WIN OVERLAY -->
+
+    <div class="overlay" id="overlay">
+
+        <div class="dialog">
+
+            <h2 id="overlayTitle">
+                ❌⭕ TIC TAC TOE
+            </h2>
+
+            <p id="overlayMessage">
+
+                Welcome to Tic Tac Toe!
+
+                Challenge your friend and win!
+
+            </p>
+
+            <button id="startBtn">
+                ▶ Play Now
+            </button>
+
+            <a href="../index.html" class="home-link">
+                🏠 Home
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <script src="tic-tac-toe.js"></script>
+
+</body>
+
+</html>

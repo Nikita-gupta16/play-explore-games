@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #090920, #25105c, #080820);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 750px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 30px;
+    border-radius: 25px;
+    border: 1px solid #a855f7;
+    box-shadow: 0 0 30px #8b5cf6;
+}
+
+h1 {
+    color: #d8b4fe;
+    font-size: 38px;
+    margin-bottom: 10px;
+    text-shadow: 0 0 15px #a855f7;
+}
+
+p {
+    margin-bottom: 20px;
+    color: #ddd;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.stats div {
+    background: #32106b;
+    padding: 12px 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px #9333ea;
+}
+
+.game-area {
+    height: 380px;
+    background: linear-gradient(135deg, #101044, #29105a);
+    border: 2px solid #a855f7;
+    border-radius: 18px;
+    position: relative;
+    overflow: hidden;
+}
+
+.message {
+    position: absolute;
+    top: 45%;
+    width: 100%;
+    text-align: center;
+    font-size: 22px;
+    color: #f0abfc;
+    pointer-events: none;
+}
+
+.bubble {
+    position: absolute;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 2px solid rgba(255,255,255,0.8);
+    background: radial-gradient(circle at 30% 25%,
+        #ffffff,
+        #f0abfc 20%,
+        #c084fc 55%,
+        #7e22ce);
+    box-shadow: 0 0 15px #d946ef;
+    animation: float 2s ease-in-out infinite alternate;
+}
+
+.bubble:hover {
+    filter: brightness(1.3);
+}
+
+@keyframes float {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-12px);
+    }
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+button {
+    padding: 13px 24px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(45deg, #9333ea, #ec4899);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 18px #d946ef;
+}
+
+.home-btn {
+    margin-top: 15px;
+    background: #312e81;
+}
+
+[hidden] {
+    display: none !important;
+}

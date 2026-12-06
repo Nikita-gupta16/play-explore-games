@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Car Racing | Game Arcade</title>
+
+    <link rel="stylesheet" href="car-race.css">
+
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <!-- HEADER -->
+
+        <header class="header">
+
+            <a href="../index.html" class="home-btn">
+                🏠 Home
+            </a>
+
+            <h1>🏎️ CAR RACING</h1>
+
+            <button id="soundBtn">
+                🔊 Sound ON
+            </button>
+
+        </header>
+
+
+        <!-- GAME STATS -->
+
+        <div class="stats">
+
+            <div class="stat">
+                <span>⭐ Score</span>
+                <h2 id="score">0</h2>
+            </div>
+
+            <div class="stat">
+                <span>🏆 Level</span>
+                <h2 id="level">1</h2>
+            </div>
+
+            <div class="stat">
+                <span>⚡ Speed</span>
+                <h2 id="speed">1</h2>
+            </div>
+
+            <div class="stat">
+                <span>🥇 Best</span>
+                <h2 id="bestScore">0</h2>
+            </div>
+
+        </div>
+
+
+        <!-- GAME AREA -->
+
+        <div class="game-area">
+
+            <canvas id="gameCanvas"
+                width="400"
+                height="600">
+            </canvas>
+
+            <!-- GAME OVERLAY -->
+
+            <div class="overlay" id="overlay">
+
+                <div class="dialog">
+
+                    <h2 id="overlayTitle">
+                        🏎️ CAR RACING
+                    </h2>
+
+                    <p id="overlayMessage">
+                        Avoid enemy cars and reach the target score!
+                    </p>
+
+                    <button id="startBtn">
+                        ▶ PLAY NOW
+                    </button>
+
+                    <button id="nextLevelBtn" hidden>
+                        ➡ NEXT LEVEL
+                    </button>
+
+                    <button id="restartBtn" hidden>
+                        🔄 RESTART
+                    </button>
+
+                    <a href="../index.html" class="home-link">
+                        🏠 HOME
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CONTROLS -->
+
+        <div class="controls">
+
+            <button id="leftBtn">
+                ⬅ LEFT
+            </button>
+
+            <button id="rightBtn">
+                RIGHT ➡
+            </button>
+
+        </div>
+
+
+        <p class="instructions">
+
+            Use LEFT and RIGHT arrow keys to control your car.
+
+            Avoid enemy cars and reach the target score!
+
+        </p>
+
+    </div>
+
+
+    <script src="car-race.js"></script>
+
+</body>
+
+</html>

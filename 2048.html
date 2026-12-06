@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>2048 Number Puzzle | Game Arcade</title>
+
+    <link rel="stylesheet" href="2048.css">
+
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <!-- HEADER -->
+
+        <header class="header">
+
+            <a href="../index.html" class="home-btn">
+                🏠 Home
+            </a>
+
+            <h1>🔢 2048 PUZZLE</h1>
+
+            <button id="restartBtn" class="restart-btn">
+                🔄 Restart
+            </button>
+
+        </header>
+
+
+        <!-- GAME DESCRIPTION -->
+
+        <div class="game-description">
+
+            <h2>Join the Numbers!</h2>
+
+            <p>
+                Combine matching numbers and reach 2048!
+            </p>
+
+        </div>
+
+
+        <!-- STATS -->
+
+        <div class="stats">
+
+            <div class="stat-card">
+
+                <span>⭐ Score</span>
+
+                <h2 id="score">0</h2>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span>🏆 Best</span>
+
+                <h2 id="bestScore">0</h2>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span>🎯 Level</span>
+
+                <h2 id="level">1</h2>
+
+            </div>
+
+        </div>
+
+
+        <!-- GAME BOARD -->
+
+        <div class="game-board" id="gameBoard">
+
+        </div>
+
+
+        <!-- GAME MESSAGE -->
+
+        <div class="game-message">
+
+            <h2 id="message">
+                Make your first move!
+            </h2>
+
+        </div>
+
+
+        <!-- CONTROLS -->
+
+        <div class="controls">
+
+            <p>Use arrow keys to move the tiles.</p>
+
+            <div class="control-buttons">
+
+                <button class="control-btn" data-direction="up">
+                    ⬆️
+                </button>
+
+                <div class="middle-controls">
+
+                    <button class="control-btn" data-direction="left">
+                        ⬅️
+                    </button>
+
+                    <button class="control-btn" data-direction="down">
+                        ⬇️
+                    </button>
+
+                    <button class="control-btn" data-direction="right">
+                        ➡️
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ACTION BUTTONS -->
+
+        <div class="action-buttons">
+
+            <button id="nextLevelBtn" hidden>
+                ➡️ Next Level
+            </button>
+
+            <button id="restartGameBtn">
+                🔄 Restart Game
+            </button>
+
+        </div>
+
+
+        <!-- INSTRUCTIONS -->
+
+        <div class="instructions">
+
+            <h3>🎮 How to Play</h3>
+
+            <p>
+                1. Use arrow keys to move numbers.
+            </p>
+
+            <p>
+                2. Match two identical numbers.
+            </p>
+
+            <p>
+                3. Matching numbers combine into one.
+            </p>
+
+            <p>
+                4. Reach 2048 to complete the level.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- GAME OVERLAY -->
+
+    <div class="overlay" id="overlay">
+
+        <div class="dialog">
+
+            <h2 id="overlayTitle">
+                🔢 2048 NUMBER PUZZLE
+            </h2>
+
+            <p id="overlayMessage">
+                Combine matching numbers and reach 2048!
+            </p>
+
+            <button id="startBtn">
+                ▶ PLAY NOW
+            </button>
+
+            <button id="overlayNextBtn" hidden>
+                🏆 NEXT LEVEL
+            </button>
+
+            <button id="overlayRestartBtn" hidden>
+                🔄 RESTART
+            </button>
+
+            <a href="../index.html" class="home-link">
+                🏠 HOME
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <script src="2048.js"></script>
+
+</body>
+
+</html>

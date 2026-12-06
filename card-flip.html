@@ -1,0 +1,104 @@
+\<!DOCTYPE html>
+
+\<html lang="en">
+
+\<head>     \<meta charset="UTF-8">     \<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+```
+<title>Card Flip Challenge | Game Arcade</title>
+
+<link rel="stylesheet" href="card-flip.css">
+```
+
+\</head>
+
+\<body>
+
+```
+<div class="game-container">
+
+    <header class="header">
+
+        <a href="../index.html" class="home-btn">🏠 Home</a>
+
+        <h1>🃏 CARD FLIP</h1>
+
+        <button id="restartBtn" class="restart-btn">
+            🔄 Restart
+        </button>
+
+    </header>
+
+    <div class="stats">
+
+        <div class="stat-card">
+            <span>⭐ Score</span>
+            <h2 id="score">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <span>🎯 Moves</span>
+            <h2 id="moves">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <span>⏱ Time</span>
+            <h2 id="timer">60</h2>
+        </div>
+
+        <div class="stat-card">
+            <span>🏆 Best</span>
+            <h2 id="bestScore">0</h2>
+        </div>
+
+    </div>
+
+    <div class="level-info">
+        <h2>Level <span id="level">1</span></h2>
+        <p>Find all matching card pairs!</p>
+    </div>
+
+    <div class="game-board" id="gameBoard"></div>
+
+    <p class="instructions">
+        Flip two cards. Find matching symbols to earn points!
+    </p>
+
+</div>
+
+<!-- GAME OVERLAY -->
+
+<div class="overlay" id="overlay">
+
+    <div class="dialog">
+
+        <h2 id="overlayTitle">🃏 Card Flip Challenge</h2>
+
+        <p id="overlayMessage">
+            Match all the cards before time runs out!
+        </p>
+
+        <button id="startBtn">▶ Play Now</button>
+
+        <button id="nextLevelBtn" hidden>
+            ➡ Next Level
+        </button>
+
+        <button id="overlayRestartBtn">
+            🔄 Restart
+        </button>
+
+        <a href="../index.html" class="overlay-home">
+            🏠 Home
+        </a>
+
+    </div>
+
+</div>
+
+<script src="card-flip.js"></script>
+```
+
+\</body>
+
+\</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Number Guessing Game</title>
+
+    <link rel="stylesheet" href="number-guess.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <h1>🔢 Number Guessing Game</h1>
+
+        <p>Guess the secret number between 1 and 100!</p>
+
+        <div class="stats">
+
+            <div>
+                Level: <span id="level">1</span>
+            </div>
+
+            <div>
+                Attempts: <span id="attempts">0</span>
+            </div>
+
+            <div>
+                Score: <span id="score">0</span>
+            </div>
+
+        </div>
+
+        <div class="game-box">
+
+            <h2>🎯 Enter Your Guess</h2>
+
+            <input
+                type="number"
+                id="guessInput"
+                placeholder="Enter number"
+                min="1"
+                max="100"
+            >
+
+            <button id="guessBtn">Submit Guess</button>
+
+            <p id="message">Start guessing!</p>
+
+            <p id="hint">You have 7 attempts.</p>
+
+        </div>
+
+        <div class="buttons">
+
+            <button id="startBtn">▶ Start Game</button>
+
+            <button id="nextBtn" hidden>
+                Next Level ➜
+            </button>
+
+            <button id="restartBtn" hidden>
+                🔄 Restart
+            </button>
+
+        </div>
+
+        <button class="home-btn" onclick="goHome()">
+            🏠 Back to Arcade
+        </button>
+
+    </div>
+
+    <script src="number-guess.js"></script>
+
+</body>
+</html>

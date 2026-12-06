@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Snake Game | Game Arcade</title>
+
+    <link rel="stylesheet" href="snake.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <a href="../index.html" class="home-btn">🏠 Home</a>
+
+            <h1>🐍 Snake Game</h1>
+
+            <div class="score-box">
+                <span>Score</span>
+                <h2 id="score">0</h2>
+            </div>
+
+        </header>
+
+        <!-- GAME INFORMATION -->
+        <div class="game-info">
+
+            <div class="info-card">
+                <span>🏆 Best Score</span>
+                <h2 id="bestScore">0</h2>
+            </div>
+
+            <div class="info-card">
+                <span>⚡ Level</span>
+                <h2 id="level">1</h2>
+            </div>
+
+        </div>
+
+        <!-- GAME BOARD -->
+        <div class="board-container">
+
+            <canvas id="gameCanvas" width="600" height="600"></canvas>
+
+            <div class="overlay" id="overlay">
+
+                <h2 id="overlayTitle">🐍 Snake Game</h2>
+
+                <p id="overlayText">
+                    Eat the food and grow your snake!
+                </p>
+
+                <button id="startBtn">▶ Play Now</button>
+
+            </div>
+
+        </div>
+
+        <!-- CONTROLS -->
+        <div class="controls">
+
+            <button id="pauseBtn">⏸ Pause</button>
+
+            <button id="restartBtn">🔄 Restart</button>
+
+        </div>
+
+        <!-- MOBILE CONTROLS -->
+        <div class="mobile-controls">
+
+            <button class="up" data-direction="up">⬆</button>
+
+            <div class="middle-controls">
+
+                <button data-direction="left">⬅</button>
+
+                <button data-direction="down">⬇</button>
+
+                <button data-direction="right">➡</button>
+
+            </div>
+
+        </div>
+
+        <p class="instruction">
+            Use Arrow Keys or WASD to move the snake.
+            Don't hit the walls or your own body!
+        </p>
+
+    </div>
+
+    <script src="snake.js"></script>
+
+</body>
+
+</html>

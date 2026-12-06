@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bubble Pop Game</title>
+    <link rel="stylesheet" href="bubble-pop.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <h1>🫧 Bubble Pop</h1>
+        <p>Pop as many bubbles as you can!</p>
+
+        <div class="stats">
+            <div>Score: <span id="score">0</span></div>
+            <div>Time: <span id="time">30</span>s</div>
+            <div>Level: <span id="level">1</span></div>
+        </div>
+
+        <div class="game-area" id="gameArea">
+            <div class="message" id="message">
+                Press Start to Play!
+            </div>
+        </div>
+
+        <div class="buttons">
+            <button id="startBtn">▶ Start Game</button>
+            <button id="nextBtn" hidden>Next Level ➜</button>
+            <button id="restartBtn" hidden>🔄 Restart</button>
+        </div>
+
+        <button class="home-btn" onclick="goHome()">
+            🏠 Back to Arcade
+        </button>
+
+    </div>
+
+    <script src="bubble-pop.js"></script>
+</body>
+</html>

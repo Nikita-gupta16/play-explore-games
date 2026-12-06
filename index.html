@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Game Arcade | Ultimate Gaming Zone</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <div class="logo">
+            🎮 GAME <span>ARCADE</span>
+        </div>
+
+        <nav>
+            <a href="#home" class="active">🏠 Home</a>
+            <a href="#achievements">🏆 Achievements</a>
+            <a href="#leaderboard">📊 Leaderboard</a>
+            <a href="#profile">👤 Profile</a>
+        </nav>
+
+        <div class="nav-right">
+            <button id="soundBtn">🔊 Sound ON</button>
+            <!-- BACKGROUND MUSIC -->
+
+<audio id="backgroundMusic" loop>
+    <source src="audio/background-music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- MUSIC BUTTON -->
+
+<button id="soundBtn" onclick="toggleMusic()">
+    🔊 Sound ON
+</button>
+
+            <div class="avatar">🧑🏻</div>
+        </div>
+
+    </header>
+
+
+    <!-- MAIN CONTAINER -->
+    <main class="container" id="home">
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <div class="mascot">🧑🏻‍🚀</div>
+
+                <div class="hero-title">
+
+                    <h1>play</h1>
+                    <h1 class="yellow">Explore win</h1>
+
+                    <p>⭐ Play • Explore • Win Rewards ⭐</p>
+
+                    <button class="main-play" id="playMain">
+                        ▶ PLAY NOW
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- MY STATS -->
+            <div class="stats-card" id="profile">
+
+                <h2>👑 My Stats</h2>
+
+                <div class="stat">
+                    <span>⭐ Total Stars:</span>
+                    <strong id="totalStars">0</strong>
+                </div>
+
+                <div class="stat">
+                    <span>🎮 Games Played:</span>
+                    <strong id="gamesPlayed">0</strong>
+                </div>
+
+                <div class="stat">
+                    <span>🏆 Best Score:</span>
+                    <strong id="bestScore">0</strong>
+                </div>
+
+                <a href="#achievements" class="achievement-btn">
+                    View Achievements →
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- GAMES SECTION -->
+        <section class="games-section" id="games">
+
+            <div class="section-title">
+                <h2>🎮 Explore Games</h2>
+                <span>10 GAMES • ENDLESS FUN</span>
+            </div>
+
+            <div class="games-grid" id="gamesGrid"></div>
+
+        </section>
+
+
+        <!-- BOTTOM FEATURES -->
+        <section class="features">
+
+            <div class="feature">
+                <span>🎁</span>
+                <div>
+                    <h3>Daily Rewards</h3>
+                    <p>Get Free Stars</p>
+                </div>
+            </div>
+
+            <div class="feature" id="leaderboard">
+                <span>📊</span>
+                <div>
+                    <h3>Leaderboard</h3>
+                    <p>Compete Globally</p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <span>⭐</span>
+                <div>
+                    <h3>Unlock Levels</h3>
+                    <p>Be a Pro Gamer</p>
+                </div>
+            </div>
+
+        </section>
+
+
+        <footer>
+            ✨ Let's Play & Have Fun! ✨
+        </footer>
+
+    </main>
+
+
+    <!-- GAME POPUP -->
+    <div class="modal" id="gameModal">
+
+        <div class="modal-content">
+
+            <button class="close" id="closeModal">×</button>
+
+            <div class="modal-icon" id="modalEmoji">🎮</div>
+
+            <h2 id="modalTitle">Game Name</h2>
+
+            <p id="modalDescription">Get ready to play!</p>
+
+            <button class="start-btn" id="startGame">
+                ▶ Start Game
+            </button>
+
+            <button class="back-btn" id="cancelGame">
+                Back to Arcade
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
